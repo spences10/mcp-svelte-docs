@@ -47,7 +47,12 @@ svelte_definition(identifier: string, format?: "syntax"|"quick"|"full")
 - `"full"` - Complete documentation with examples (~500-1000 words,
   default)
 
-### Available Identifiers (28+)
+### Common Identifiers
+
+**SvelteKit routing and data:** `+page.svelte`, `+page.server.ts`,
+`+layout.server.ts`, `+server.ts`, `load`, `actions`, `enhance`,
+`$app.navigation`, and `$app.state`. Pass the identifier as shown,
+including dots in the `$app.*` names.
 
 **Core Runes:** `$state`, `$state.raw`, `$state.snapshot`, `$derived`,
 `$derived.by`, `$props`, `$bindable`, `$effect`, `$effect.pre`,
